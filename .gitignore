@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.code-workspace
+
+# Log / temporanei
+*.log
+*.tmp

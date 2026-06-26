@@ -1,0 +1,15 @@
+/*
+Theme Name: Al Cardinale
+Theme URI: https://github.com/EnricoParavano/Cardinale
+Author: Enrico Paravano
+Description: Tema su misura per il Ristorante Al Cardinale (Remanzacco, Udine). Homepage e pagina menù con cucina sincera e gusto raffinato.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: alcardinale
+*/
+
+/* Gli stili reali sono in assets/css/ ed enqueued da functions.php */
